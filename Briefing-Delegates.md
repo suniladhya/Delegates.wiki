@@ -1,4 +1,4 @@
-# Delegate is a type, Like the function pointers.
+_Delegate is a type, Like the function pointers._
 
 ## Delegate are used in a sequence of steps.
 
@@ -20,8 +20,20 @@ _syntax:_
 
 [delegate_Name] delegate_Instance = MethodName1 <+> MethodName2 <-> MethodName1
 
+delegate_Instance += MethodName1
+
+delegate_Instance -= MethodName1
+
 [delegate_Name] delegate_Instance = new [delegate_Name]_(MethodName)_
 
+// Instantiate Del by using an anonymous method.
+
+    Del del3 = delegate(string name)
+    { Console.WriteLine("Notification received for: {0}", name); };
+
+// Instantiate Del by using a lambda expression.
+    
+`Del del4 = name =>  { Console.WriteLine("Notification received for: {0}", name); };`
     
     using System;
 
@@ -93,3 +105,4 @@ _syntax:_
       Goodbye, D! 
     */
 
+### Invocation
