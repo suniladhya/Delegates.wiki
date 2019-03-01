@@ -1,0 +1,1 @@
+[dotnet_delegates](https://www.akadia.com/services/dotnet_delegates_and_events.html)
