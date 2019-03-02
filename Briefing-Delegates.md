@@ -1,5 +1,10 @@
-_Delegate is a type, Like the function pointers._
+_Delegate is a type to encapsulate method(s), Like the function pointers./ **A Place holder for Method(s)**_
 
+_Delegate encapsulate a reference to a method inside a delegate object. It Provides an Advantage of **Abstraction** as, delegate object in code can call the referenced method, without knowledge at compile time **which methods will be invoked**._
+
+_When Multiple Methods attached to the Delegate, a Delegate is called Multi cast Delegate._
+
+**Note:**_Delegates can hold the reference of static and instance Methods_
 ## Delegate are used in a sequence of steps.
 
 1. Declaration
@@ -106,3 +111,12 @@ delegate_Instance -= MethodName1
     */
 
 ### Invocation
+
+##Advantages:
+* Multiple Methods can be invoked by simple invocation of Delegate.
+* 
+##DisAdvantages:
+
+[Why to Use](https://buildplease.com/pages/why-delegates/):
+
+When to use
