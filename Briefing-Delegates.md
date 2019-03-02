@@ -112,11 +112,25 @@ delegate_Instance -= MethodName1
 
 ### Invocation
 
-##Advantages:
-* Multiple Methods can be invoked by simple invocation of Delegate.
-* 
-##DisAdvantages:
+## Advantages:
+* **Abstraction** by _Multiple Methods can be invoked by simple invocation of Delegate._
+* Perform Call Backs
 
+## Disadvantages:
+* A delegate instance may be accidentally overwritten. As there is no restriction on use of **Assignment Operator** which can result in over write of reference method.
+  * Code Snippet:
+    ```
+    delegate_Instance = Method01;
+
+    delegate_Instance += Method21;
+
+    delegate_Instance += Method22;
+
+    delegate_Instance = Method2; 
+
+    //It should be like-> delegate_Instance += Method2;
+_As a Result all the previous reference are lost_
+* Can violate Encapsulation, As delegate can be called Any where.(fix is Using [Events]())
 [Why to Use](https://buildplease.com/pages/why-delegates/):
 
 When to use
