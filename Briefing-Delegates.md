@@ -133,4 +133,6 @@ _As a Result all the previous reference are lost_
 * Can violate Encapsulation, As delegate can be called Any where.(fix is Using [Events]())
 [Why to Use](https://buildplease.com/pages/why-delegates/):
 
+Insecure, As can be accessed outside Class. Solution: Events
+
 When to use
